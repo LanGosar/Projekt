@@ -1,4 +1,4 @@
-<img width="451" height="684" alt="image" src="https://github.com/user-attachments/assets/2a9625cb-55da-44da-818e-7ba1b119596f" /><img width="451" height="684" alt="image" src="https://github.com/user-attachments/assets/939724be-5277-4606-9234-3461d633fc8f" /><img width="451" height="684" alt="image" src="https://github.com/user-attachments/assets/19b4de02-a205-475e-8b80-7f370ee3fd94" /># SkiPlan AI
+# SkiPlan AI
 
 Člana skupine — Mark Repnik, Lan Gosar
 
